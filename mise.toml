@@ -1,3 +1,14 @@
 [tools]
 go = "1.27"
 node = "26.14"
+opam = "2.6"
+
+[hooks.enter]
+shell = "zsh"
+script = "eval $(opam env --switch=default)"
+
+[tasks.setup]
+run = [
+  "opam init --no-setup",
+  "echo run 'eval $(opam env --switch=default)' or leave and come back",
+]
