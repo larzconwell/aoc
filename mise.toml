@@ -2,6 +2,7 @@
 go = "1.27"
 node = "26.14"
 opam = "2.6"
+rust = "1.100"
 
 [hooks.enter]
 shell = "zsh"
